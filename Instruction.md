@@ -7,7 +7,7 @@ docker compose up
 ```
 
 # Frontend
-* http://localhose:3000
+* http://localhost:3000
 
 # Backend
-* http://localhose:3030
+* http://localhost:3030
